@@ -1,0 +1,28 @@
+[
+  {
+    "id": "addr-1",
+    "userId": "user-1",
+    "label": "Home",
+    "street": "123 Main Street",
+    "city": "Lagos",
+    "state": "Lagos",
+    "zipCode": "100001",
+    "country": "Nigeria",
+    "isDefault": true,
+    "createdAt": "2023-01-01T00:00:00.000Z",
+    "updatedAt": "2023-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "addr-2",
+    "userId": "user-1",
+    "label": "Work",
+    "street": "456 Business Avenue",
+    "city": "Lagos",
+    "state": "Lagos",
+    "zipCode": "100002",
+    "country": "Nigeria",
+    "isDefault": false,
+    "createdAt": "2023-01-01T00:00:00.000Z",
+    "updatedAt": "2023-01-01T00:00:00.000Z"
+  }
+]

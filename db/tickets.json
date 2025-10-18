@@ -1,0 +1,12 @@
+[
+  {
+    "id": "ticket-1",
+    "userId": "user-1",
+    "subject": "Late Delivery",
+    "description": "My order was delivered 30 minutes late",
+    "status": "resolved",
+    "priority": "normal",
+    "createdAt": "2023-01-15T13:00:00.000Z",
+    "updatedAt": "2023-01-16T10:00:00.000Z"
+  }
+]

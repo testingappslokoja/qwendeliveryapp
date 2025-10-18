@@ -1,0 +1,1 @@
+I'd like to create a new fullstack application as part of the greenfield workflow. I need to start with creating a Product Requirements Document (PRD) for this new application. Since I'm in the Qwen Code environment, I should use the appropriate BMAD commands to create the PRD using the PM agent.

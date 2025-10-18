@@ -1,0 +1,10 @@
+[
+  {
+    "id": "feedback-1",
+    "userId": "user-1",
+    "orderId": "ORDER-1001",
+    "rating": 5,
+    "comment": "Excellent service! Delivered on time and the driver was very professional.",
+    "createdAt": "2023-01-16T09:00:00.000Z"
+  }
+]

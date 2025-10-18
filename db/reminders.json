@@ -1,0 +1,12 @@
+[
+  {
+    "id": "reminder-1",
+    "userId": "user-1",
+    "cylinderSize": 12.5,
+    "frequency": "monthly",
+    "lastRefillDate": "2023-01-15T00:00:00.000Z",
+    "nextReminderDate": "2023-02-15T00:00:00.000Z",
+    "enabled": true,
+    "createdAt": "2023-01-15T13:00:00.000Z"
+  }
+]
